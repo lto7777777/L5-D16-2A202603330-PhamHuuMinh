@@ -1,0 +1,27 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "2A202603330",
+  "track": "D",
+  "status": "completed",
+  "protocol": {
+    "pool": "nuScenes v1.0-trainval, split val: 150 cảnh, 6.019 keyframe LIDAR_TOP",
+    "evaluation_unit": "scene",
+    "baseline": {
+      "name": "Đếm ảnh trước khi gộp",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Đếm cảnh đã xác minh, rồi đếm điểm nhìn sau khi gộp ảnh gần trùng",
+      "seed": null
+    },
+    "split_rule": "Ngưỡng gộp chọn trên split train (700 cảnh), số báo cáo tính trên split val (150 cảnh). Hai split không chung cảnh nào nên không rò rỉ.",
+    "verification_rule": "Mã cảnh lấy từ scene.json của bộ dữ liệu. Kiểm thêm 19 cặp ảnh liên tiếp bằng mắt trên hình ba ô, bán kính 32 m, gồm 5 cặp chọn theo mức lệch lớn nhất, 6 cặp ngẫu nhiên trong các cặp đã gộp và 8 cặp còn lại trải đều các trường hợp.",
+    "scene_basis": "verified",
+    "coverage_axes": [
+      "dia_diem",
+      "thoi_diem",
+      "thoi_tiet"
+    ],
+    "grouping_rule": "Trong một cảnh, keyframe ở lại nhóm hiện tại khi xe cách mốc neo không quá 1,0 m và lệch hướng không quá 5 độ; vượt một trong hai thì mở nhóm mới."
+  }
+}

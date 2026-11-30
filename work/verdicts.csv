@@ -1,0 +1,20 @@
+scene,kind,left_id,right_id,dist_m,dyaw_deg,grouped,nbox_left,nbox_right,class_l1,near_duplicate,reason
+scene-0018,gopsai,f0e4797551024f9487a016ee9d9e29e1,6cc2a560dacc42149e0780bfb6efe682,0.84,2.2,true,94,104,10,false,"10 doi tuong moi xuat hien phia tren ben trai, nen tinh van chong khit"
+scene-0003,gopsai,df87d08ce3644995bc7ad5721a725899,20684b77c01641e7a5ada48308a0b1e1,0.976,0.09,true,34,25,9,false,9 doi tuong bien mat giua hai khung
+scene-0276,gopsai,3502d36d2c76428f9b79f2854e96b696,152db7f344954b7196402b92caa57e1c,0.0,0.01,true,73,80,7,false,"xe dung yen 0,000 m nhung nhom nguoi di bo dich chuyen va them 7 doi tuong"
+scene-0017,gopsai,6ec76d5f32224d11bdc44c4dcd356461,d995c004834a4c4eb5ef3c7dbefc720a,0.011,0.03,true,69,63,6,false,"6 doi tuong lech nhau, phan con lai chong khit"
+scene-0552,gopsai,aa9848eff6fd40a88148dadfa611b10b,5a2d3dfe7075436fb5826dfc45e53495,0.875,0.1,true,19,23,6,false,"xe chi nhich 0,875 m nhung dong xe nguoc chieu dich chuyen ro"
+scene-0003,gopdung,f56a544064a548a39a81f18cc8f633c5,f286cdaef36648cba3b6a24d2178dc8a,0.01,0.02,true,42,42,0,true,"42 khung bao chong khit, nen tinh trung nhau"
+scene-0014,gopdung,43cfc03be6f842ae8942c995f8e3f2fb,b4799bade00a402693dfa295adeea027,0.003,0.0,true,1,1,0,true,chi 1 khung bao va chong khit hoan toan
+scene-0095,gopdung,5369488db9e94abcaacb56ed00a0def6,77b3e8a94b22491a97efb1e8f2b742b7,0.0,0.01,true,24,24,0,true,"24 khung bao chong khit, xe dung yen"
+scene-0907,botsot,6fa648b737424bb3bfbbc61a4793b93f,7368f9a60ca84a549ef52deaa0b2196e,0.105,0.05,false,15,15,0,true,"hai o nhin nhu nhau, khung bao chi lech khoang 0,1 m"
+scene-1068,botsot,15e3c606ce914cb9a30c3ea7747a1779,1835a3f7c52240c2b779b6ee8b48c6f7,0.109,0.01,false,8,8,0,true,"8 khung bao chong khit, chi lech nhe"
+scene-0797,botsot,98ed36568ff04788807662cc63893caa,e221caf49c0743bb8a869535d0b84ef7,0.13,0.05,false,10,9,1,false,"mot doi tuong bien mat, 10 con 9"
+scene-0796,khonggop,c1676a2feac74eee8aa38ca3901787d6,d6b0de49811b4d1b86a0933719c0c44a,7.66,0.81,false,21,22,5,false,"diem nhin doi khac, khung bao cach nhau khoang 7 m"
+scene-1070,khonggop,55b96b9a99fe494ebc7886b8715322b4,77fa92b807e649bd9b39b2c2efa78177,7.261,0.33,false,11,13,2,false,hang xe do lech khoang 7 m theo huong di
+scene-0771,ngaunhien,a2125808ffbc44feb85812295db72781,e019f3b906734b6db807756748a4da2d,0.0,0.01,true,41,39,2,true,"nen va khung bao chong khit, 2 doi tuong o ria bien mat"
+scene-0784,ngaunhien,e93a65747910425b84b2bbd494bc854b,1bbd8e175113452fa6ce51973a43e6fa,0.0,0.01,true,32,33,1,true,"chong khit, them 1 doi tuong o ria"
+scene-0794,ngaunhien,957dd8ab9d1a485db836900f627054ae,a987b99ecf854f21a243a03959677ab1,0.0,0.0,true,36,35,1,false,nhieu xe dich chuyen thay ro du so luong chi lech 1
+scene-0564,ngaunhien,6bfa08277a1e4ec4b85872ee56f288e5,fc65df7ebef547eca13d3f0481212ed8,0.249,0.23,true,37,39,2,true,"bai do xe, khung bao chong khit theo buoc nhich 0,25 m"
+scene-0780,ngaunhien,a416a39a7bb7445e8e083863990dc2a5,021dac450e464cc8bdc4f2f0baf2235b,0.002,0.01,true,26,26,0,true,26 khung bao chong khit
+scene-0556,ngaunhien,809dc18ace284668b6b5995c67529d77,e991851a80d849f082070405128a942f,0.103,0.02,true,11,14,3,false,them 3 doi tuong tren tong so 11

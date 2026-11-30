@@ -1,0 +1,7 @@
+scene,left_id,right_id,dist_m,dyaw_deg,grouped,nbox_left,nbox_right,class_l1,group_id,kind
+scene-0771,a2125808ffbc44feb85812295db72781,e019f3b906734b6db807756748a4da2d,0.0,0.01,true,41,39,2,scene-0771-v001,ngaunhien
+scene-0784,e93a65747910425b84b2bbd494bc854b,1bbd8e175113452fa6ce51973a43e6fa,0.0,0.01,true,32,33,1,scene-0784-v001,ngaunhien
+scene-0794,957dd8ab9d1a485db836900f627054ae,a987b99ecf854f21a243a03959677ab1,0.0,0.0,true,36,35,1,scene-0794-v001,ngaunhien
+scene-0564,6bfa08277a1e4ec4b85872ee56f288e5,fc65df7ebef547eca13d3f0481212ed8,0.249,0.23,true,37,39,2,scene-0564-v001,ngaunhien
+scene-0780,a416a39a7bb7445e8e083863990dc2a5,021dac450e464cc8bdc4f2f0baf2235b,0.002,0.01,true,26,26,0,scene-0780-v002,ngaunhien
+scene-0556,809dc18ace284668b6b5995c67529d77,e991851a80d849f082070405128a942f,0.103,0.02,true,11,14,3,scene-0556-v031,ngaunhien

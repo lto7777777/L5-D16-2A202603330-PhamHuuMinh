@@ -1,0 +1,8 @@
+# Tep sinh lai duoc bang script, khong can day len repo
+work/ego_keyframes.json
+work/pairs/
+work/pairs_rand/
+work/rerun.log
+snap/
+__pycache__/
+*.pyc
