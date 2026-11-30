@@ -31,7 +31,7 @@ DEV = "train"
 LOC = {"boston-seaport": "bos", "singapore-onenorth": "one",
        "singapore-queenstown": "que", "singapore-hollandvillage": "hol"}
 ACCESS = "2026-11-30"
-CHECKER = "2A202603330"
+CHECKER = "Pham Huu Minh"
 RAIN = re.compile(r"\brain")
 AFTER = re.compile(r"after rain")
 NIGHT = re.compile(r"\bnight")

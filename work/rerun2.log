@@ -1,0 +1,47 @@
+split dev (train): 27430 cap lien tiep
+   0.00 -  0.10 m :   5022  (18.3%)
+   0.10 -  0.25 m :    375  ( 1.4%)
+   0.25 -  0.50 m :    518  ( 1.9%)
+   0.50 -  0.75 m :    540  ( 2.0%)
+   0.75 -  1.00 m :    630  ( 2.3%)
+   1.00 -  1.50 m :   1560  ( 5.7%)
+   1.50 -  2.00 m :   1911  ( 7.0%)
+   2.00 -  3.00 m :   5220  (19.0%)
+   3.00 -  5.00 m :   9607  (35.0%)
+   5.00 -  8.00 m :   1948  ( 7.1%)
+   8.00 - 100.00 m :     99  ( 0.4%)
+
+kho (split val): 150 canh, 6019 keyframe
+diem nhin sau khi gop (nguong 1,0 m / 5 do): 4793
+  nguong 0.5 m -> 4948 diem nhin (82.2% so anh)
+  nguong 1.0 m -> 4793 diem nhin (79.6% so anh)
+  nguong 2.0 m -> 4439 diem nhin (73.7% so anh)
+cap lien tiep trong kho: 5869 | thuat toan gop: 1226 (20.9%)
+  cap da gop ma so luong tung lop giong nhau: 632 (51.5%)
+
+o do phu (chi tieu 6 canh moi o):
+  cell_id              canh  keyframe diemnhin  thieu
+  bos_dem_khong_mua       0         0        0      6
+  bos_dem_mua             0         0        0      6
+  bos_ngay_khong_mua     53      2122     1407      0
+  bos_ngay_mua           24       968      878      0
+  hol_dem_khong_mua      12       482      420      0
+  hol_dem_mua             3       120      109      3
+  hol_ngay_khong_mua      0         0        0      6
+  hol_ngay_mua            0         0        0      6
+  one_dem_khong_mua       0         0        0      6
+  one_dem_mua             0         0        0      6
+  one_ngay_khong_mua     35      1399     1158      0
+  one_ngay_mua            0         0        0      6
+  que_dem_khong_mua       0         0        0      6
+  que_dem_mua             0         0        0      6
+  que_ngay_khong_mua     23       928      821      0
+  que_ngay_mua            0         0        0      6
+  tong thieu: 63 luot canh | o trong: 10 (bos_dem_khong_mua, bos_dem_mua, hol_ngay_khong_mua, hol_ngay_mua, one_dem_khong_mua, one_dem_mua, one_ngay_mua, que_dem_khong_mua, que_dem_mua, que_ngay_mua)
+  bam 1500/6019
+  bam 3000/6019
+  bam 4500/6019
+  bam 6000/6019
+
+da ghi work/summary.json, work/pairs_all.csv, work/candidates.csv,
+de-D/data_manifest.csv (6019 dong), evidence/observations.csv, evidence/quota.csv
