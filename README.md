@@ -199,7 +199,7 @@ Kế hoạch thu bù, xếp theo mức thiếu: sáu ô đêm còn trống ở B
 
 ### Demo và đóng góp
 
-Nhóm này chỉ có một người, mã 2A202603330, và làm toàn bộ: đọc metadata nuScenes, viết bốn script trong `scripts/`, dựng bảng độ phủ, vẽ và chấm 19 cặp hình, viết báo cáo.
+Nhóm này chỉ có một người: Phạm Hữu Minh, mã 2A202603330, làm toàn bộ các phần gồm đọc metadata nuScenes, viết bốn script trong `scripts/`, dựng bảng độ phủ, vẽ và chấm 19 cặp hình, viết báo cáo. Trong `data_manifest.csv` tên này viết không dấu để cột `rights_checked_by` giữ nguyên dạng ASCII, tránh lỗi phông khi mở bằng bảng tính.
 
 Bước đã demo: chạy `python -I -X utf8 scripts/coverage.py`, nó in bảng phân bố khoảng di chuyển trên split train rồi bảng 16 ô độ phủ, sau đó mở `evidence/quota.csv` và `evidence/observations.csv` để đối chiếu.
 
